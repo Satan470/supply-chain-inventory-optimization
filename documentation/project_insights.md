@@ -12,10 +12,10 @@ The objective is to identify inventory risks, optimize replenishment decisions, 
 - Total inventory: 589 units.
 - Total inventory valuation: ₹4,014,750.
 - Customer outstanding demand: 146 units.
-- Inventory shortage against outstanding demand: 28 units.
+- Customer-demand shortage: 28 units, calculated by comparing outstanding demand with total available stock for each product.
 
 ### Replenishment Analysis
-- Three products have critical customer-demand shortages:
+- Three products have customer-demand shortages:
   - Webcam: 18 units.
   - Router: 8 units.
   - Graphics Card: 2 units.
@@ -29,16 +29,17 @@ The objective is to identify inventory risks, optimize replenishment decisions, 
 
 ### Warehouse Analysis
 - Eight warehouse-product combinations are below their reorder levels.
-- Total warehouse reorder shortage: 29 units.
-- Potential stock transfers can reduce purchasing requirements.
+- Total warehouse-level reorder shortage: 29 units.
+- Inter-warehouse stock transfers offer an opportunity to reduce additional purchasing requirements.
 
 ## 3. Business Recommendations
 
 1. Prioritize replenishment of webcams, routers, and graphics cards.
 2. Monitor suppliers with late deliveries and improve delivery reliability.
-3. Use inter-warehouse stock transfers before purchasing additional inventory.
+3. Evaluate inter-warehouse stock transfers before purchasing additional inventory.
 4. Review reorder levels regularly based on demand patterns.
 5. Monitor procurement spending and inventory valuation.
+6. Track both customer-demand shortages and warehouse-level reorder risks.
 
 ## 4. Tools and Technologies
 
