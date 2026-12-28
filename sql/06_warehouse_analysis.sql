@@ -4,7 +4,7 @@
 -- 1. Inventory stock by warehouse
 SELECT
     w.warehouse_name,
-    w.city,
+    w.location,
     SUM(i.stock_quantity) AS total_stock_units,
     SUM(i.stock_quantity * p.unit_cost) AS inventory_value
 FROM warehouses w
@@ -15,7 +15,7 @@ JOIN products p
 GROUP BY
     w.warehouse_id,
     w.warehouse_name,
-    w.city
+    w.location
 ORDER BY inventory_value DESC;
 
 -- 2. Products below warehouse reorder levels
