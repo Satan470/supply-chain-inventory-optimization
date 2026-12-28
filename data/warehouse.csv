@@ -1,0 +1,7 @@
+warehouse_id,warehouse_name,location,capacity
+1,North Distribution Center,Delhi,10000
+2,West Distribution Center,Mumbai,12000
+3,South Distribution Center,Bangalore,9000
+4,East Distribution Center,Kolkata,8000
+5,Central Distribution Center,Indore,11000
+6,Punjab Distribution Center,Chandigarh,7500
