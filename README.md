@@ -52,29 +52,13 @@ The goal is to turn operational data into actionable business insights using SQL
 
 The dashboard contains four analytical pages.
 
-### 1. Executive Overview
-
 ![Executive Overview](screenshots/executive_overview.png)
-
-Provides a high-level view of inventory, procurement, outstanding demand, and inventory shortages.
-
-### 2. Supplier Performance
 
 ![Supplier Performance](screenshots/supplier_performance.png)
 
-Analyzes supplier spending, delivery performance, ratings, and late deliveries.
-
-### 3. Inventory & Replenishment
-
 ![Inventory & Replenishment](screenshots/inventory_replenishment.png)
 
-Identifies stock shortages, product-level risks, and replenishment priorities.
-
-### 4. Order & Delivery Analysis
-
 ![Order & Delivery Analysis](screenshots/order_delivery_analysis.png)
-
-Analyzes customer order status, demand patterns, and delivery performance.
 
 ## Repository Structure
 
