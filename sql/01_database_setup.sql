@@ -5,6 +5,18 @@
 -- DBMS: PostgreSQL
 -- =====================================================
 
+-- Project tables:
+-- products
+-- inventory
+-- orders
+-- suppliers
+-- warehouses
+-- product_suppliers
+-- purchase_orders
+--
+-- Note: This script inspects the existing database structure.
+-- It does not create or modify tables.
+
 -- Database was created separately in PostgreSQL.
 -- Connect to supply_chain_db before running these queries.
 
