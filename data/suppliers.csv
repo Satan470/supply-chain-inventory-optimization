@@ -1,0 +1,11 @@
+supplier_id,supplier_name,city,country,rating,lead_time_days
+1,TechSource India,Delhi,India,4.5,5
+2,Global Electronics,Mumbai,India,4.2,7
+3,Prime Components,Bangalore,India,4.8,3
+4,Smart Supply Co,Chennai,India,4.1,8
+5,Reliable Traders,Pune,India,4.4,6
+6,NextGen Suppliers,Hyderabad,India,4.7,4
+7,Metro Wholesale,Kolkata,India,3.9,9
+8,Apex Distributors,Ahmedabad,India,4.3,5
+9,FutureTech Supplies,Jaipur,India,4.6,4
+10,Universal Components,Chandigarh,India,4.5,6
