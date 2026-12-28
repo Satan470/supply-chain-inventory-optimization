@@ -6,9 +6,9 @@ SELECT
     p.product_name,
     w.warehouse_name,
     i.stock_quantity,
-    i.recorder_level,
+    i.reorder_level,
     CASE
-        WHEN i.stock_quantity < i.recorder_level
+        WHEN i.stock_quantity < i.reorder_level
             THEN 'REORDER REQUIRED'
         ELSE 'SUFFICIENT STOCK'
     END AS stock_status
